@@ -1,0 +1,11 @@
+C:\Users\romina_acosta\Desktop\chapter java\src\main\java\com\ordermanager\consumer\OrderProcessor.java
+C:\Users\romina_acosta\Desktop\chapter java\src\main\java\com\ordermanager\inventory\StockManager.java
+C:\Users\romina_acosta\Desktop\chapter java\src\main\java\com\ordermanager\Main.java
+C:\Users\romina_acosta\Desktop\chapter java\src\main\java\com\ordermanager\model\Order.java
+C:\Users\romina_acosta\Desktop\chapter java\src\main\java\com\ordermanager\model\OrderType.java
+C:\Users\romina_acosta\Desktop\chapter java\src\main\java\com\ordermanager\model\ProcessingResult.java
+C:\Users\romina_acosta\Desktop\chapter java\src\main\java\com\ordermanager\model\ProcessingStatus.java
+C:\Users\romina_acosta\Desktop\chapter java\src\main\java\com\ordermanager\producer\OrderProducer.java
+C:\Users\romina_acosta\Desktop\chapter java\src\main\java\com\ordermanager\strategy\ProcessingStrategy.java
+C:\Users\romina_acosta\Desktop\chapter java\src\main\java\com\ordermanager\strategy\PurchaseStrategy.java
+C:\Users\romina_acosta\Desktop\chapter java\src\main\java\com\ordermanager\strategy\ReturnStrategy.java

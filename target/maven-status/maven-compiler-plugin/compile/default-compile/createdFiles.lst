@@ -1,0 +1,11 @@
+com\ordermanager\consumer\OrderProcessor.class
+com\ordermanager\model\Order.class
+com\ordermanager\model\ProcessingResult.class
+com\ordermanager\inventory\StockManager.class
+com\ordermanager\model\OrderType.class
+com\ordermanager\Main.class
+com\ordermanager\strategy\ProcessingStrategy.class
+com\ordermanager\strategy\PurchaseStrategy.class
+com\ordermanager\model\ProcessingStatus.class
+com\ordermanager\producer\OrderProducer.class
+com\ordermanager\strategy\ReturnStrategy.class

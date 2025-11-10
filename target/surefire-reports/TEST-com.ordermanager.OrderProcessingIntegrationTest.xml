@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.ordermanager.OrderProcessingIntegrationTest" time="3.266" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\romina_acosta\Desktop\chapter java\target\test-classes;C:\Users\romina_acosta\Desktop\chapter java\target\classes;C:\Users\romina_acosta\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.1\junit-jupiter-api-5.10.1.jar;C:\Users\romina_acosta\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\romina_acosta\.m2\repository\org\junit\platform\junit-platform-commons\1.10.1\junit-platform-commons-1.10.1.jar;C:\Users\romina_acosta\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\romina_acosta\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.1\junit-jupiter-engine-5.10.1.jar;C:\Users\romina_acosta\.m2\repository\org\junit\platform\junit-platform-engine\1.10.1\junit-platform-engine-1.10.1.jar;C:\Users\romina_acosta\.m2\repository\org\mockito\mockito-core\5.7.0\mockito-core-5.7.0.jar;C:\Users\romina_acosta\.m2\repository\net\bytebuddy\byte-buddy\1.14.9\byte-buddy-1.14.9.jar;C:\Users\romina_acosta\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.9\byte-buddy-agent-1.14.9.jar;C:\Users\romina_acosta\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\romina_acosta\.m2\repository\org\mockito\mockito-junit-jupiter\5.7.0\mockito-junit-jupiter-5.7.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="GMT-03:00"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
+    <property name="sun.java.command" value="C:\Users\romina_acosta\AppData\Local\Temp\surefire15988354972791050703\surefirebooter-20251110124839758_3.jar C:\Users\romina_acosta\AppData\Local\Temp\surefire15988354972791050703 2025-11-10T12-48-39_288-jvmRun1 surefire-20251110124839758_1tmp surefire_0-20251110124839758_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\romina_acosta\Desktop\chapter java\target\test-classes;C:\Users\romina_acosta\Desktop\chapter java\target\classes;C:\Users\romina_acosta\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.1\junit-jupiter-api-5.10.1.jar;C:\Users\romina_acosta\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\romina_acosta\.m2\repository\org\junit\platform\junit-platform-commons\1.10.1\junit-platform-commons-1.10.1.jar;C:\Users\romina_acosta\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\romina_acosta\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.1\junit-jupiter-engine-5.10.1.jar;C:\Users\romina_acosta\.m2\repository\org\junit\platform\junit-platform-engine\1.10.1\junit-platform-engine-1.10.1.jar;C:\Users\romina_acosta\.m2\repository\org\mockito\mockito-core\5.7.0\mockito-core-5.7.0.jar;C:\Users\romina_acosta\.m2\repository\net\bytebuddy\byte-buddy\1.14.9\byte-buddy-1.14.9.jar;C:\Users\romina_acosta\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.9\byte-buddy-agent-1.14.9.jar;C:\Users\romina_acosta\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\romina_acosta\.m2\repository\org\mockito\mockito-junit-jupiter\5.7.0\mockito-junit-jupiter-5.7.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\romina_acosta"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-01-21"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\romina_acosta\Desktop\chapter java"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\romina_acosta\AppData\Local\Temp\surefire15988354972791050703\surefirebooter-20251110124839758_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.14+8-LTS-191"/>
+    <property name="user.name" value="Romina_Acosta"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\romina_acosta\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\ROMINA~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.14"/>
+    <property name="user.dir" value="C:\Users\romina_acosta\Desktop\chapter java"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Java\jdk-17\bin;c:\Users\romina_acosta\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Google\Chrome\Application;C:\Program Files\Java\jdk-8.0.422.05-hotspot\bin;C:\Program Files\Java\jre-8.0.422.05-hotspot;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\maven\apache-maven-3.9.9\bin;C:\Program Files\PuTTY\;C:\Program Files\Docker\Docker\resources\bin;C:\ProgramData\chocolatey\bin;C:\Users\romina_acosta\AppData\Local\Android\Sdk\platform-tools;C:\Users\romina_acosta\AppData\Local\Android\Sdk\emulator;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\romina_acosta\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1\bin;C:\maven\apache-maven-3.9.9\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2025.1\bin;C:\Prog;C:\Program Files\nodejs\;C:\Program Files\Java\jdk-17\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\romina_acosta\AppData\Local\Microsoft\WindowsApps;C:\Users\romina_acosta\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1\bin;;C:\maven\apache-maven-3.9.9\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2025.1\bin;;C:\Program Files\Java\jdk-17;C:\Program Files\Java\jre-8.0.422.05-hotspot;C:\Users\romina_acosta\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\romina_acosta\AppData\Roaming\npm;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.14+8-LTS-191"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="shouldHandleConcurrentPurchasesAndReturnsCorrectly" classname="com.ordermanager.OrderProcessingIntegrationTest" time="3.219">
+    <system-out><![CDATA[INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 0 for client C0.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 1 for client C1.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 2 for client C2.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 3 for client C3.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 4 for client C4.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 5 for client C5.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 6 for client C6.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 7 for client C7.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 8 for client C8.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 9 for client C9.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 10 for client C10.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 11 for client C11.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 12 for client C12.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 13 for client C13.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 14 for client C14.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 15 for client C15.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 16 for client C16.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 17 for client C17.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 18 for client C18.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 19 for client C19.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 20 for client C20.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 21 for client C21.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 22 for client C22.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 23 for client C23.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 24 for client C24.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 25 for client C25.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 26 for client C26.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 27 for client C27.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 28 for client C28.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 29 for client C29.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 30 for client C30.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 31 for client C31.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 32 for client C32.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 42 for client C42.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 33 for client C33.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 34 for client C34.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 35 for client C35.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 36 for client C36.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 37 for client C37.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 38 for client C38.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 39 for client C39.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 40 for client C40.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 41 for client C41.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 43 for client C43.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 44 for client C44.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 45 for client C45.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 46 for client C46.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 47 for client C47.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 48 for client C48.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 49 for client C49.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 50 for client C50.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 51 for client C51.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 52 for client C52.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 53 for client C53.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 54 for client C54.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 55 for client C55.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 56 for client C56.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 57 for client C57.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 58 for client C58.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 59 for client C59.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 60 for client C60.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 61 for client C61.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 62 for client C62.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 63 for client C63.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 64 for client C64.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 65 for client C65.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 66 for client C66.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 67 for client C67.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 68 for client C68.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 69 for client C69.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 70 for client C70.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 80 for client C80.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 71 for client C71.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 72 for client C72.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 83 for client C83.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 73 for client C73.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 74 for client C74.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 75 for client C75.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 76 for client C76.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 77 for client C77.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 78 for client C78.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 79 for client C79.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 81 for client C81.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 82 for client C82.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 84 for client C84.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 85 for client C85.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 86 for client C86.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 87 for client C87.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 88 for client C88.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 89 for client C89.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 90 for client C90.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 91 for client C91.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 92 for client C92.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 93 for client C93.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 94 for client C94.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 95 for client C95.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 96 for client C96.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 97 for client C97.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 98 for client C98.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 99 for client C99.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 100 for client C100.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 101 for client C101.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 102 for client C102.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 103 for client C103.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 104 for client C104.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 105 for client C105.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 106 for client C106.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 107 for client C107.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 108 for client C108.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 109 for client C109.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 110 for client C110.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 111 for client C111.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 112 for client C112.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 113 for client C113.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 114 for client C114.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 115 for client C115.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 116 for client C116.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 117 for client C117.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 118 for client C118.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 119 for client C119.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 120 for client C120.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 121 for client C121.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 122 for client C122.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 123 for client C123.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 124 for client C124.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 125 for client C125.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 126 for client C126.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 127 for client C127.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 128 for client C128.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 129 for client C129.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 130 for client C130.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 131 for client C131.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 141 for client C141.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 132 for client C132.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 133 for client C133.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 134 for client C134.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 135 for client C135.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 136 for client C136.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 137 for client C137.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 138 for client C138.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 139 for client C139.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 140 for client C140.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 142 for client C142.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 143 for client C143.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 144 for client C144.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 145 for client C145.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 146 for client C146.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 147 for client C147.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 148 for client C148.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 149 for client C149.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 150 for client C150.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 151 for client C151.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 152 for client C152.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 153 for client C153.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 154 for client C154.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 155 for client C155.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 156 for client C156.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 157 for client C157.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 158 for client C158.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 159 for client C159.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 160 for client C160.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 170 for client C170.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 161 for client C161.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 162 for client C162.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 163 for client C163.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 164 for client C164.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 165 for client C165.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 166 for client C166.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 167 for client C167.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 168 for client C168.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 169 for client C169.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 171 for client C171.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 172 for client C172.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 173 for client C173.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 174 for client C174.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 175 for client C175.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 176 for client C176.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 177 for client C177.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 178 for client C178.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 179 for client C179.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 180 for client C180.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 181 for client C181.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 182 for client C182.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 183 for client C183.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 184 for client C184.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 185 for client C185.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 186 for client C186.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 187 for client C187.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 188 for client C188.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 189 for client C189.
+INFO: Processor pool-2-thread-6 successfully processed PURCHASE order 190 for client C190.
+INFO: Processor pool-2-thread-7 successfully processed PURCHASE order 191 for client C191.
+INFO: Processor pool-2-thread-8 successfully processed PURCHASE order 192 for client C192.
+INFO: Processor pool-2-thread-9 successfully processed PURCHASE order 193 for client C193.
+INFO: Processor pool-2-thread-10 successfully processed PURCHASE order 194 for client C194.
+INFO: Processor pool-2-thread-1 successfully processed PURCHASE order 195 for client C195.
+INFO: Processor pool-2-thread-2 successfully processed PURCHASE order 196 for client C196.
+INFO: Processor pool-2-thread-3 successfully processed PURCHASE order 197 for client C197.
+INFO: Processor pool-2-thread-4 successfully processed PURCHASE order 198 for client C198.
+INFO: Processor pool-2-thread-5 successfully processed PURCHASE order 199 for client C199.
+INFO: Processor pool-2-thread-6 successfully processed RETURN order 200 for client R0.
+INFO: Processor pool-2-thread-8 successfully processed RETURN order 202 for client R2.
+INFO: Processor pool-2-thread-9 successfully processed RETURN order 203 for client R3.
+INFO: Processor pool-2-thread-10 successfully processed RETURN order 204 for client R4.
+INFO: Processor pool-2-thread-9 successfully processed RETURN order 212 for client R12.
+INFO: Processor pool-2-thread-10 successfully processed RETURN order 213 for client R13.
+INFO: Processor pool-2-thread-5 successfully processed RETURN order 209 for client R9.
+INFO: Processor pool-2-thread-10 successfully processed RETURN order 215 for client R15.
+INFO: Processor pool-2-thread-7 successfully processed RETURN order 201 for client R1.
+INFO: Processor pool-2-thread-10 successfully processed RETURN order 217 for client R17.
+INFO: Processor pool-2-thread-5 successfully processed RETURN order 216 for client R16.
+INFO: Processor pool-2-thread-7 successfully processed RETURN order 218 for client R18.
+INFO: Processor pool-2-thread-5 successfully processed RETURN order 220 for client R20.
+INFO: Processor pool-2-thread-7 successfully processed RETURN order 221 for client R21.
+INFO: Processor pool-2-thread-5 successfully processed RETURN order 222 for client R22.
+INFO: Processor pool-2-thread-7 successfully processed RETURN order 223 for client R23.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 208 for client R8.
+INFO: Processor pool-2-thread-7 successfully processed RETURN order 225 for client R25.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 226 for client R26.
+INFO: Processor pool-2-thread-7 successfully processed RETURN order 227 for client R27.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 228 for client R28.
+INFO: Processor pool-2-thread-7 successfully processed RETURN order 229 for client R29.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 230 for client R30.
+INFO: Processor pool-2-thread-9 successfully processed RETURN order 214 for client R14.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 232 for client R32.
+INFO: Processor pool-2-thread-3 successfully processed RETURN order 207 for client R7.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 234 for client R34.
+INFO: Processor pool-2-thread-3 successfully processed RETURN order 235 for client R35.
+INFO: Processor pool-2-thread-2 successfully processed RETURN order 206 for client R6.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 236 for client R36.
+INFO: Processor pool-2-thread-2 successfully processed RETURN order 238 for client R38.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 239 for client R39.
+INFO: Processor pool-2-thread-2 successfully processed RETURN order 240 for client R40.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 241 for client R41.
+INFO: Processor pool-2-thread-2 successfully processed RETURN order 242 for client R42.
+INFO: Processor pool-2-thread-1 successfully processed RETURN order 205 for client R5.
+INFO: Processor pool-2-thread-2 successfully processed RETURN order 244 for client R44.
+INFO: Processor pool-2-thread-1 successfully processed RETURN order 245 for client R45.
+INFO: Processor pool-2-thread-8 successfully processed RETURN order 211 for client R11.
+INFO: Processor pool-2-thread-1 successfully processed RETURN order 247 for client R47.
+INFO: Processor pool-2-thread-8 successfully processed RETURN order 248 for client R48.
+INFO: Processor pool-2-thread-1 successfully processed RETURN order 249 for client R49.
+INFO: Processor pool-2-thread-8 successfully processed RETURN order 250 for client R50.
+INFO: Processor pool-2-thread-1 successfully processed RETURN order 251 for client R51.
+INFO: Processor pool-2-thread-8 successfully processed RETURN order 252 for client R52.
+INFO: Processor pool-2-thread-1 successfully processed RETURN order 253 for client R53.
+INFO: Processor pool-2-thread-8 successfully processed RETURN order 254 for client R54.
+INFO: Processor pool-2-thread-6 successfully processed RETURN order 210 for client R10.
+INFO: Processor pool-2-thread-1 successfully processed RETURN order 255 for client R55.
+INFO: Processor pool-2-thread-6 successfully processed RETURN order 257 for client R57.
+INFO: Processor pool-2-thread-1 successfully processed RETURN order 258 for client R58.
+INFO: Processor pool-2-thread-6 successfully processed RETURN order 259 for client R59.
+INFO: Processor pool-2-thread-1 successfully processed RETURN order 260 for client R60.
+INFO: Processor pool-2-thread-6 successfully processed RETURN order 261 for client R61.
+INFO: Processor pool-2-thread-8 successfully processed RETURN order 256 for client R56.
+INFO: Processor pool-2-thread-6 successfully processed RETURN order 263 for client R63.
+INFO: Processor pool-2-thread-8 successfully processed RETURN order 264 for client R64.
+INFO: Processor pool-2-thread-6 successfully processed RETURN order 265 for client R65.
+INFO: Processor pool-2-thread-8 successfully processed RETURN order 266 for client R66.
+INFO: Processor pool-2-thread-6 successfully processed RETURN order 267 for client R67.
+INFO: Processor pool-2-thread-8 successfully processed RETURN order 268 for client R68.
+INFO: Processor pool-2-thread-6 successfully processed RETURN order 269 for client R69.
+INFO: Processor pool-2-thread-2 successfully processed RETURN order 246 for client R46.
+INFO: Processor pool-2-thread-6 successfully processed RETURN order 271 for client R71.
+INFO: Processor pool-2-thread-2 successfully processed RETURN order 272 for client R72.
+INFO: Processor pool-2-thread-6 successfully processed RETURN order 273 for client R73.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 243 for client R43.
+INFO: Processor pool-2-thread-6 successfully processed RETURN order 275 for client R75.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 276 for client R76.
+INFO: Processor pool-2-thread-6 successfully processed RETURN order 277 for client R77.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 278 for client R78.
+INFO: Processor pool-2-thread-3 successfully processed RETURN order 237 for client R37.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 280 for client R80.
+INFO: Processor pool-2-thread-9 successfully processed RETURN order 233 for client R33.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 282 for client R82.
+INFO: Processor pool-2-thread-9 successfully processed RETURN order 283 for client R83.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 284 for client R84.
+INFO: Processor pool-2-thread-9 successfully processed RETURN order 285 for client R85.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 286 for client R86.
+INFO: Processor pool-2-thread-7 successfully processed RETURN order 231 for client R31.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 288 for client R88.
+INFO: Processor pool-2-thread-7 successfully processed RETURN order 289 for client R89.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 290 for client R90.
+INFO: Processor pool-2-thread-7 successfully processed RETURN order 291 for client R91.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 292 for client R92.
+INFO: Processor pool-2-thread-7 successfully processed RETURN order 293 for client R93.
+INFO: Processor pool-2-thread-5 successfully processed RETURN order 224 for client R24.
+INFO: Processor pool-2-thread-7 successfully processed RETURN order 295 for client R95.
+INFO: Processor pool-2-thread-10 successfully processed RETURN order 219 for client R19.
+INFO: Processor pool-2-thread-7 successfully processed RETURN order 297 for client R97.
+INFO: Processor pool-2-thread-10 successfully processed RETURN order 298 for client R98.
+INFO: Processor pool-2-thread-7 successfully processed RETURN order 299 for client R99.
+INFO: Processor pool-2-thread-5 successfully processed RETURN order 296 for client R96.
+INFO: Processor pool-2-thread-4 successfully processed RETURN order 294 for client R94.
+INFO: Processor pool-2-thread-9 successfully processed RETURN order 287 for client R87.
+INFO: Processor pool-2-thread-3 successfully processed RETURN order 281 for client R81.
+INFO: Processor pool-2-thread-6 successfully processed RETURN order 279 for client R79.
+INFO: Processor pool-2-thread-2 successfully processed RETURN order 274 for client R74.
+INFO: Processor pool-2-thread-8 successfully processed RETURN order 270 for client R70.
+INFO: Processor pool-2-thread-1 successfully processed RETURN order 262 for client R62.
+]]></system-out>
+  </testcase>
+</testsuite>
